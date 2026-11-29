@@ -12,4 +12,4 @@ LLM inference engineer on the [RTP-LLM](https://github.com/alibaba/rtp-llm) team
 
 ## Notes
 
-I write about my work and thoughts on kernels, inference systems and RL infra on [Zhihu](https://www.zhihu.com/people/shi-nian-zhi-yue-20).
+I write about my work and thoughts on kernels, inference systems and RL infra on **[Zhihu](https://www.zhihu.com/people/shi-nian-zhi-yue-20)**.
