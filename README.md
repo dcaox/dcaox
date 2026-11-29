@@ -2,7 +2,7 @@
 
 LLM inference engineer on the [RTP-LLM](https://github.com/alibaba/rtp-llm) team.
 
-**Interests:** LLM training & inference acceleration · NVIDIA GPU kernel optimization · RL infrastructure
+**Interests:** LLM training & inference acceleration · GPU kernel optimization · RL infrastructure
 
 ## Background
 
@@ -12,4 +12,4 @@ LLM inference engineer on the [RTP-LLM](https://github.com/alibaba/rtp-llm) team
 
 ## Writing
 
-I write about my work and thoughts on kernels, inference systems and RL infra on [知乎主页](https://www.zhihu.com/people/shi-nian-zhi-yue-20).
+I write about my work and thoughts on kernels, inference systems and RL infra on [Zhihu](https://www.zhihu.com/people/shi-nian-zhi-yue-20).
