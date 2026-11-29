@@ -2,9 +2,9 @@
 
 LLM inference engineer on the [RTP-LLM](https://github.com/alibaba/rtp-llm) team.
 
-**Interests:** LLM training & inference acceleration · GPU kernel optimization · RL infrastructure
+**Interests:** LLM training & inference optimization · GPU kernel optimization · RL infrastructure
 
-## Background
+## Experience
 
 - Pretraining infra intern, Will (Wizard Intelligence Learning Lab), WizardQuant
 - Inference engine intern, TensorRT-LLM team, NVIDIA
